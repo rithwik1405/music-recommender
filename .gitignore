@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit local config / caches
+.streamlit/
+.cache/
+
+# Generated runtime artifacts
+photo.png
+images/photo.png
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets (never commit)
+.env
+*.env
+
